@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static site: index.html, css/, js/, assets/ and cv/ are served as they are.
+# These values override the build settings saved in the Netlify project, which
+# still point at a previous version of the site that had a build step.
+[build]
+  command = "echo 'Static site: nothing to build'"
+  publish = "."
