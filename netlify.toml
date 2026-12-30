@@ -1,8 +1,10 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
-# Static site: index.html, css/, js/, assets/ and cv/ are served as they are.
-# These values override the build settings saved in the Netlify project, which
-# still point at a previous version of the site that had a build step.
+# Static site: there is nothing to compile, so the build only copies the files
+# visitors need into dist/. Add any new top-level file or folder to this list.
+#
+# Keep publish pointing at a real folder. With publish = "." the deploy still
+# looked for the "dist" folder saved in the Netlify project settings and failed.
 [build]
-  command = "echo 'Static site: nothing to build'"
-  publish = "."
+  command = "mkdir -p dist && cp -R index.html css js assets cv dist/"
+  publish = "dist"

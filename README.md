@@ -13,3 +13,7 @@ A static, responsive portfolio for Muhammad Faiz, presenting backend engineering
 ## Run locally
 
 Open `index.html` in a browser, or serve the project directory with a local static HTTP server. The page loads Tailwind, Font Awesome, and Google Fonts from their CDNs.
+
+## Deploy
+
+Netlify copies `index.html`, `css/`, `js/`, `assets/` and `cv/` into `dist/` and publishes that folder. When you add a new top-level file or folder to the site, add it to the build command in `netlify.toml` too.
