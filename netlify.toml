@@ -6,5 +6,5 @@
 # Keep publish pointing at a real folder. With publish = "." the deploy still
 # looked for the "dist" folder saved in the Netlify project settings and failed.
 [build]
-  command = "mkdir -p dist && cp -R index.html css js assets cv dist/"
+  command = "mkdir -p dist && cp -R index.html css js assets dist/"
   publish = "dist"
